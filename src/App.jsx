@@ -19,7 +19,7 @@
 
 // export default App;
 
-import Create from "./components/Create";
+import Create from "./Components/Create";
 import Read from "./Components/Read";
 
 const App = () => {
